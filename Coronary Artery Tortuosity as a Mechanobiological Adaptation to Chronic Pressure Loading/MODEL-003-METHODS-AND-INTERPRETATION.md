@@ -1,0 +1,31 @@
+# MODEL-003 — Passive layered wall and local hoop-strain screening
+
+6 December 2026. **Reduced-order hypothesis screen, not validated FSI or a mechanically equilibrated curved three-dimensional artery.** Source MODEL-003-LAYERED-WALL.js, MODEL-003-LOCAL-RINGS.js, MODEL-003-RESULTS.csv.
+
+## Reproduce
+node -e "const w=require('./MODEL-003-LAYERED-WALL.js'); const r=require('./MODEL-003-LOCAL-RINGS.js').run(w,require('./MODEL-001-ARCH.js').model,require('./MODEL-002-HYDRAULICS.js').hydro); console.log(JSON.stringify(r,null,2))"
+
+## Constitutive law and reference state
+Holzapfel et al. 2005, PMID 16006541, Eq 1–2 and Table 3, 13 human nonstenotic LAD autopsy specimens, uniaxial strip fits. All 13 paired layer parameter sets and arithmetic mean set transcribed from original PDF. No independent biaxial validation of these parameterizations. W=mu*(I1−3)+(k1/k2)*(exp(k2*[(1−rho)*(I1−3)^2+rho*max(I4−1,0)^2])−1); I1=lambda_theta²+lambda_z²+lambda_r²; I4=lambda_theta² cos²(phi)+lambda_z² sin²(phi), angle measured from circumferential direction. Fiber term inactive in compression. Parameters kPa. No residual stresses or layer-specific unloaded incompatibilities; bonded concentric reference radii assumed 1.35, 1.59, 1.91, 2.25 mm based on mean unloaded dimensions, identical for all specimens. The actual individual geometry/reference state was not fitted. Baseline axial stretch 1.044 for all.
+
+Incompressibility gives r(R)=sqrt(a²+(R²−A²)/lambda_z). Integrate radial equilibrium for P=integral[(sigma_theta−sigma_r)/r dr]. Reduced external axial force F=pi integral[(2(sigma_z−sigma_r)−(sigma_theta−sigma_r))*r dr], with zero external pressure gauge and pressure end load removed; convert kPa mm² to N. Solve lumen radius by bisection. Derive EA=dF/dln(lambda_z)|P and beta=−F_P/EA by central differences. Mean model at 80 mmHg and lambda_z=1.044: EA=5.7343 N, F=.26611 N, beta=−.00041807/mmHg; near the preliminary Van Andel estimate −.00041, but EA differs markedly (13.56 N in Model 001). Individual beta ranges −.0006121 to +.0003742 at this chosen reference; 12 negative, 1 positive. The agreement in beta is not independent validation of full response. Model mean parameters at lambda_z=1.2 predict excessive F ~527 N, and some individual parameter sets produce much larger values; do not extrapolate to high stretches. Constitutive domain and parameter identifiability need explicit audit.
+
+## Coupling
+Model 002 combined coronary waveform without epicardial external pressure, sampled every 40 time steps (50 phase samples, dt=.02 s), phase-zero pressure 77.2375 mmHg. Compare TI 1 vs 1.05, D=30 mm, n=1, k=.02 N/mm² and imposed anchor shortening 0 or 3%. Obtain axial tangent coefficients, radii and effective baseline force from layered section at phase zero; homogeneous section EI approximation from Model 001. Obtain signed total centerline log strain increment as residual membrane strain + beta*dP (not residual strain alone); add signed bending increment −r_mid*cos(phi)*delta_curvature. Five centerline locations u=0,.25,.5,.75,1, four azimuths. Local axial stretch lambda_z=1.044*exp(total local incremental strain). For each location solve independent axisymmetric ring at local prescribed lambda_z and common P. This uses a midwall bending lever arm and assumes uniform axial stretch through each local ring. Does not enforce azimuthal compatibility, global curved-tube force equilibrium or layer shear. Not a 3D solution. Geometry/pressure/force coupling is one-way and tangent, no iteration back from local wall states; no active tone (Huo/Lu not yet incorporated), no viscoelasticity or growth. Pressure and motion waveforms illustrative.
+
+Outputs: for each layer at its reference radial midpoint, compute local peak-to-peak cyclic log hoop strain; report arithmetic mean over 20 sampled locations and maximum over these sampled locations. Not a surface/volume weighted mean, nor true global maximum or strain energy. Baseline relative change; not absolute strain from unloaded state.
+
+## Results (mean constitutive parameter set)
+| Anchor shortening | Layer | Straight mean range % | Curved mean range % | Curved maximum sampled range % |
+|---|---|---:|---:|---:|
+| 0 | intima | 2.0705 | 2.6044 | 3.1034 |
+| 0 | media | 1.5339 | 1.9751 | 2.3892 |
+| 0 | adventitia | 1.1251 | 1.4949 | 1.8435 |
+| 3% | intima | 6.0481 | 5.6213 | 6.3221 |
+| 3% | media | 4.8900 | 4.5207 | 5.1279 |
+| 3% | adventitia | 3.9981 | 3.6741 | 4.2075 |
+
+Straight mean and maximum coincide in this simplified homogeneous geometry. Anchor force range at fixed anchors .106704 vs .084923 N, with 3% motion .068224 vs .045762 N. All 56 cases (14 material sets × 2 TI × 2 motion conditions) completed. Across individual sets only (n=13), reduced anchor force in 13/13 for either motion condition. Without motion, reduced mean and sampled maximum hoop excursion in 1/13 for every layer. With 3% motion, reduced mean hoop excursion in 13/13 for every layer, increased maximum sampled hoop excursion in 13/13. Intima mean relative reduction 3.7–11.8% with motion. Counts refer to parameter sets under fixed illustrative conditions, not patients or inferential statistics.
+
+## Checks and limitations
+Unloaded P=0/lambda_z=1 recovered reference lumen radius and near-zero force. Pressure residual <8e−11 mmHg in solved cases. EA at 24 vs 96 radial quadrature points per layer differed <8e−7 relative for mean set at 80 mmHg. Main screening uses 12 points/layer; temporal and spatial peak convergence not yet demonstrated. Numerical checks do not validate physical model; source uniaxial fits, assumed geometry, omitted residual stress, highly nonlinear response at high stretches, prescribed waveform, local-ring compatibility limitation, and absence of active tone must be resolved. No claim of reduction in circumferential stress, constituent stress, strain energy, DIT or plaque. Result supports conditional redistribution: mean cyclic hoop excursion can decrease while sampled local peaks increase; pressure-only case usually reverses direction. Mean and peak endpoints must be kept separate. Next gate: compatible curved cross-section or 3D rod/shell/solid formulation, phase/anchor amplitude sensitivity and material calibration before any chronic growth rule.
