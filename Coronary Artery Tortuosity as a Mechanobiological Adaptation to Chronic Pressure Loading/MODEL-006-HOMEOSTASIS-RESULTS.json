@@ -1,0 +1,1090 @@
+{
+  "sets": {
+    "intima": {
+      "rows": [
+        {
+          "kind": "none",
+          "v": {
+            "strain": 1,
+            "peak": 1,
+            "stress": 1,
+            "force": 1,
+            "resistance": 1
+          }
+        },
+        {
+          "kind": "axial",
+          "v": {
+            "strain": 0.9133105772227296,
+            "peak": 1.0484039823573688,
+            "stress": 1.0094138548074496,
+            "force": 0.4286349376005563,
+            "resistance": 1.1055444572782422
+          }
+        },
+        {
+          "kind": "intimaIn",
+          "v": {
+            "strain": 1.0540072536095737,
+            "peak": 1.0540072536095741,
+            "stress": 0.5276501395653236,
+            "force": 1.36067218681464,
+            "resistance": 1.57475072423136
+          }
+        },
+        {
+          "kind": "intimaOut",
+          "v": {
+            "strain": 1.0380290075049248,
+            "peak": 1.0380290075049243,
+            "stress": 0.6579547060643073,
+            "force": 1.2722529232854236,
+            "resistance": 1.0404699437991514
+          }
+        },
+        {
+          "kind": "mediaOut",
+          "v": {
+            "strain": 0.9983447073691623,
+            "peak": 0.9983447073691626,
+            "stress": 0.9914508111690349,
+            "force": 1.0363483904731432,
+            "resistance": 1.0000596460227933
+          }
+        }
+      ],
+      "pareto3": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "pareto5": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "grid3": {
+        "counts": {
+          "none": 2,
+          "mediaOut": 107,
+          "intimaOut": 465,
+          "intimaIn": 155,
+          "axial": 132
+        },
+        "ties": 0,
+        "n": 861
+      },
+      "grid5": {
+        "counts": {
+          "none": 19,
+          "axial": 629,
+          "mediaOut": 84,
+          "intimaOut": 164,
+          "intimaIn": 105
+        },
+        "ties": 0,
+        "n": 1001
+      },
+      "equal": {
+        "winner": "axial",
+        "margin": 0.09893843814673065,
+        "ranking": [
+          {
+            "kind": "axial",
+            "score": 0.9010615618532694
+          },
+          {
+            "kind": "none",
+            "score": 1
+          },
+          {
+            "kind": "mediaOut",
+            "score": 1.0049096524806593
+          },
+          {
+            "kind": "intimaOut",
+            "score": 1.0093471176317463
+          },
+          {
+            "kind": "intimaIn",
+            "score": 1.1142175115660944
+          }
+        ]
+      }
+    },
+    "media": {
+      "rows": [
+        {
+          "kind": "none",
+          "v": {
+            "strain": 1,
+            "peak": 1,
+            "stress": 1,
+            "force": 1,
+            "resistance": 1
+          }
+        },
+        {
+          "kind": "axial",
+          "v": {
+            "strain": 0.9071455661697344,
+            "peak": 1.0519165993480932,
+            "stress": 0.8921257880948432,
+            "force": 0.4286349376005563,
+            "resistance": 1.1055444572782422
+          }
+        },
+        {
+          "kind": "intimaIn",
+          "v": {
+            "strain": 0.9877815653389588,
+            "peak": 0.9877815653389588,
+            "stress": 0.7687730493354952,
+            "force": 1.36067218681464,
+            "resistance": 1.57475072423136
+          }
+        },
+        {
+          "kind": "intimaOut",
+          "v": {
+            "strain": 1.0085904306872804,
+            "peak": 1.00859043068728,
+            "stress": 0.8743865049600845,
+            "force": 1.2722529232854236,
+            "resistance": 1.0404699437991514
+          }
+        },
+        {
+          "kind": "mediaOut",
+          "v": {
+            "strain": 0.9714421642420802,
+            "peak": 0.9714421642420796,
+            "stress": 0.9173408535404087,
+            "force": 1.0363483904731432,
+            "resistance": 1.0000596460227933
+          }
+        }
+      ],
+      "pareto3": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "pareto5": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "grid3": {
+        "counts": {
+          "none": 1,
+          "mediaOut": 359,
+          "intimaOut": 99,
+          "intimaIn": 110,
+          "axial": 292
+        },
+        "ties": 0,
+        "n": 861
+      },
+      "grid5": {
+        "counts": {
+          "none": 4,
+          "axial": 727,
+          "mediaOut": 189,
+          "intimaOut": 19,
+          "intimaIn": 62
+        },
+        "ties": 0,
+        "n": 1001
+      },
+      "equal": {
+        "winner": "axial",
+        "margin": 0.10225317400580691,
+        "ranking": [
+          {
+            "kind": "axial",
+            "score": 0.877073469698294
+          },
+          {
+            "kind": "mediaOut",
+            "score": 0.9793266437041009
+          },
+          {
+            "kind": "none",
+            "score": 1
+          },
+          {
+            "kind": "intimaOut",
+            "score": 1.0408580466838442
+          },
+          {
+            "kind": "intimaIn",
+            "score": 1.1359518182118826
+          }
+        ]
+      }
+    }
+  },
+  "targets": [
+    {
+      "layer": "intima",
+      "rows": [
+        {
+          "kind": "none",
+          "v": {
+            "strain": 0.37505288003481124,
+            "peak": 0.3750528800347994,
+            "stress": 1,
+            "force": 1,
+            "resistance": 1
+          }
+        },
+        {
+          "kind": "axial",
+          "v": {
+            "strain": 2.154247828421761,
+            "peak": 0.5685107731209426,
+            "stress": 1.0275042400694065,
+            "force": 2.5048042571671223,
+            "resistance": 1.105545121464099
+          }
+        },
+        {
+          "kind": "intimaIn",
+          "v": {
+            "strain": 0.6859234692820082,
+            "peak": 0.6859234692820084,
+            "stress": 0.5597262328617458,
+            "force": 0.029670001398912984,
+            "resistance": 1.574655431722798
+          }
+        },
+        {
+          "kind": "intimaOut",
+          "v": {
+            "strain": 0.372241685948856,
+            "peak": 0.3722416859488591,
+            "stress": 0.12910588041288054,
+            "force": 0.2581430599027341,
+            "resistance": 1.0404319917784768
+          }
+        },
+        {
+          "kind": "mediaOut",
+          "v": {
+            "strain": 0.40829534912214294,
+            "peak": 0.4082953491221431,
+            "stress": 0.9722986829642003,
+            "force": 0.894794263500946,
+            "resistance": 1.0000592428405175
+          }
+        }
+      ],
+      "pareto": [
+        "none",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "counts": {
+        "none": 54,
+        "mediaOut": 1,
+        "intimaOut": 806
+      },
+      "n": 861,
+      "target": {
+        "strain": 5.943292614784024,
+        "peak": 5.943292614784022,
+        "stress": 37.47466669971344,
+        "force": 0.06822426564501294,
+        "resistance": 6.47547360851749
+      }
+    },
+    {
+      "layer": "media",
+      "rows": [
+        {
+          "kind": "none",
+          "v": {
+            "strain": 0.27663101317931926,
+            "peak": 0.2766310131793229,
+            "stress": 1,
+            "force": 1,
+            "resistance": 1
+          }
+        },
+        {
+          "kind": "axial",
+          "v": {
+            "strain": 2.1895979694017353,
+            "peak": 0.7392896741943626,
+            "stress": 0.47515858788231685,
+            "force": 2.5048042571671223,
+            "resistance": 1.105545121464099
+          }
+        },
+        {
+          "kind": "intimaIn",
+          "v": {
+            "strain": 0.5167464981191308,
+            "peak": 0.5167464981191308,
+            "stress": 2.036889447178884,
+            "force": 0.029670001398912984,
+            "resistance": 1.574655431722798
+          }
+        },
+        {
+          "kind": "intimaOut",
+          "v": {
+            "strain": 0.1064336587651468,
+            "peak": 0.10643365876515787,
+            "stress": 0.6499018234410934,
+            "force": 0.2581430599027341,
+            "resistance": 1.0404319917784768
+          }
+        },
+        {
+          "kind": "mediaOut",
+          "v": {
+            "strain": 0.8404355609502976,
+            "peak": 0.8404355609502975,
+            "stress": 0.08607212082137815,
+            "force": 0.894794263500946,
+            "resistance": 1.0000592428405175
+          }
+        }
+      ],
+      "pareto": [
+        "none",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "counts": {
+        "none": 12,
+        "mediaOut": 397,
+        "intimaOut": 452
+      },
+      "n": 861,
+      "target": {
+        "strain": 4.805091108515217,
+        "peak": 4.805091108515218,
+        "stress": 2.885966833338122,
+        "force": 0.06822426564501294,
+        "resistance": 6.47547360851749
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": 0,
+      "layer": "intima",
+      "counts": {
+        "none": 1,
+        "mediaOut": 31,
+        "intimaOut": 117,
+        "intimaIn": 44,
+        "axial": 38
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 0,
+      "layer": "media",
+      "counts": {
+        "none": 1,
+        "mediaOut": 91,
+        "intimaOut": 25,
+        "intimaIn": 30,
+        "axial": 84
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "mediaOut"
+    },
+    {
+      "id": 1,
+      "layer": "intima",
+      "counts": {
+        "none": 6,
+        "mediaOut": 11,
+        "intimaOut": 117,
+        "intimaIn": 42,
+        "axial": 55
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 1,
+      "layer": "media",
+      "counts": {
+        "none": 1,
+        "mediaOut": 49,
+        "intimaOut": 13,
+        "axial": 152,
+        "intimaIn": 16
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "axial"
+    },
+    {
+      "id": 2,
+      "layer": "intima",
+      "counts": {
+        "none": 4,
+        "mediaOut": 21,
+        "intimaOut": 140,
+        "intimaIn": 51,
+        "axial": 15
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 2,
+      "layer": "media",
+      "counts": {
+        "none": 1,
+        "mediaOut": 118,
+        "intimaOut": 50,
+        "intimaIn": 50,
+        "axial": 12
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "mediaOut"
+    },
+    {
+      "id": 3,
+      "layer": "intima",
+      "counts": {
+        "mediaOut": 25,
+        "intimaOut": 133,
+        "intimaIn": 45,
+        "axial": 28
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 3,
+      "layer": "media",
+      "counts": {
+        "mediaOut": 121,
+        "intimaOut": 28,
+        "intimaIn": 32,
+        "axial": 50
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "mediaOut"
+    },
+    {
+      "id": 4,
+      "layer": "intima",
+      "counts": {
+        "mediaOut": 17,
+        "intimaOut": 129,
+        "intimaIn": 49,
+        "axial": 36
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 4,
+      "layer": "media",
+      "counts": {
+        "mediaOut": 24,
+        "intimaOut": 99,
+        "intimaIn": 62,
+        "axial": 46
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 5,
+      "layer": "intima",
+      "counts": {
+        "mediaOut": 13,
+        "intimaOut": 133,
+        "intimaIn": 46,
+        "axial": 39
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 5,
+      "layer": "media",
+      "counts": {
+        "mediaOut": 60,
+        "axial": 171
+      },
+      "pareto": [
+        "axial",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "axial"
+    },
+    {
+      "id": 6,
+      "layer": "intima",
+      "counts": {
+        "none": 15,
+        "intimaOut": 137,
+        "intimaIn": 46,
+        "axial": 33
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 6,
+      "layer": "media",
+      "counts": {
+        "none": 8,
+        "intimaOut": 110,
+        "intimaIn": 57,
+        "mediaOut": 10,
+        "axial": 46
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 7,
+      "layer": "intima",
+      "counts": {
+        "none": 31,
+        "intimaOut": 118,
+        "intimaIn": 34,
+        "axial": 48
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 7,
+      "layer": "media",
+      "counts": {
+        "none": 2,
+        "mediaOut": 103,
+        "intimaOut": 20,
+        "intimaIn": 32,
+        "axial": 74
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "mediaOut"
+    },
+    {
+      "id": 8,
+      "layer": "intima",
+      "counts": {
+        "none": 20,
+        "intimaOut": 126,
+        "intimaIn": 43,
+        "axial": 42
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 8,
+      "layer": "media",
+      "counts": {
+        "none": 2,
+        "mediaOut": 65,
+        "intimaOut": 41,
+        "intimaIn": 31,
+        "axial": 92
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "axial"
+    },
+    {
+      "id": 9,
+      "layer": "intima",
+      "counts": {
+        "none": 1,
+        "intimaOut": 126,
+        "intimaIn": 43,
+        "mediaOut": 17,
+        "axial": 44
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 9,
+      "layer": "media",
+      "counts": {
+        "none": 8,
+        "mediaOut": 153,
+        "axial": 70
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "mediaOut"
+      ],
+      "equal": "mediaOut"
+    },
+    {
+      "id": 10,
+      "layer": "intima",
+      "counts": {
+        "mediaOut": 26,
+        "intimaOut": 168,
+        "intimaIn": 35,
+        "axial": 2
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 10,
+      "layer": "media",
+      "counts": {
+        "mediaOut": 40,
+        "none": 13,
+        "axial": 138,
+        "intimaOut": 36,
+        "intimaIn": 4
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "axial"
+    },
+    {
+      "id": 11,
+      "layer": "intima",
+      "counts": {
+        "mediaOut": 28,
+        "intimaOut": 122,
+        "intimaIn": 39,
+        "axial": 42
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 11,
+      "layer": "media",
+      "counts": {
+        "mediaOut": 77,
+        "intimaOut": 48,
+        "intimaIn": 41,
+        "axial": 65
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "mediaOut"
+    },
+    {
+      "id": 12,
+      "layer": "intima",
+      "counts": {
+        "none": 20,
+        "intimaOut": 124,
+        "intimaIn": 48,
+        "axial": 39
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 12,
+      "layer": "media",
+      "counts": {
+        "none": 1,
+        "mediaOut": 46,
+        "intimaOut": 73,
+        "intimaIn": 50,
+        "axial": 61
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 13,
+      "layer": "intima",
+      "counts": {
+        "none": 21,
+        "intimaOut": 127,
+        "intimaIn": 46,
+        "axial": 37
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    },
+    {
+      "id": 13,
+      "layer": "media",
+      "counts": {
+        "none": 4,
+        "mediaOut": 41,
+        "intimaOut": 75,
+        "intimaIn": 48,
+        "axial": 63
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ],
+      "equal": "intimaOut"
+    }
+  ],
+  "motion": [
+    {
+      "load": "normal",
+      "motion": 0,
+      "g": 0.05,
+      "counts": {
+        "mediaOut": 68,
+        "intimaOut": 112,
+        "intimaIn": 51
+      },
+      "pareto": [
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "normal",
+      "motion": 0,
+      "g": 0.1,
+      "counts": {
+        "mediaOut": 71,
+        "intimaOut": 118,
+        "intimaIn": 42
+      },
+      "pareto": [
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "normal",
+      "motion": 0,
+      "g": 0.15,
+      "counts": {
+        "mediaOut": 73,
+        "intimaOut": 123,
+        "intimaIn": 35
+      },
+      "pareto": [
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "normal",
+      "motion": 0.03,
+      "g": 0.05,
+      "counts": {
+        "mediaOut": 26,
+        "intimaOut": 99,
+        "intimaIn": 53,
+        "axial": 53
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "normal",
+      "motion": 0.03,
+      "g": 0.1,
+      "counts": {
+        "mediaOut": 29,
+        "intimaOut": 111,
+        "intimaIn": 42,
+        "axial": 49
+      },
+      "pareto": [
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "normal",
+      "motion": 0.03,
+      "g": 0.15,
+      "counts": {
+        "none": 1,
+        "mediaOut": 30,
+        "intimaOut": 121,
+        "intimaIn": 34,
+        "axial": 45
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "high",
+      "motion": 0,
+      "g": 0.05,
+      "counts": {
+        "mediaOut": 68,
+        "intimaOut": 112,
+        "intimaIn": 51
+      },
+      "pareto": [
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "high",
+      "motion": 0,
+      "g": 0.1,
+      "counts": {
+        "mediaOut": 70,
+        "intimaOut": 121,
+        "intimaIn": 40
+      },
+      "pareto": [
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "high",
+      "motion": 0,
+      "g": 0.15,
+      "counts": {
+        "mediaOut": 72,
+        "intimaOut": 127,
+        "intimaIn": 32
+      },
+      "pareto": [
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "high",
+      "motion": 0.03,
+      "g": 0.05,
+      "counts": {
+        "none": 1,
+        "mediaOut": 20,
+        "intimaOut": 112,
+        "intimaIn": 57,
+        "axial": 41
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "high",
+      "motion": 0.03,
+      "g": 0.1,
+      "counts": {
+        "none": 1,
+        "mediaOut": 31,
+        "intimaOut": 117,
+        "intimaIn": 44,
+        "axial": 38
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    },
+    {
+      "load": "high",
+      "motion": 0.03,
+      "g": 0.15,
+      "counts": {
+        "none": 1,
+        "mediaOut": 34,
+        "intimaOut": 127,
+        "intimaIn": 34,
+        "axial": 35
+      },
+      "pareto": [
+        "none",
+        "axial",
+        "intimaIn",
+        "intimaOut",
+        "mediaOut"
+      ]
+    }
+  ]
+}
