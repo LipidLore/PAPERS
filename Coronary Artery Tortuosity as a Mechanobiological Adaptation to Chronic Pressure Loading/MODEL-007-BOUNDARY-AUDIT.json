@@ -1,0 +1,210 @@
+{
+  "errors": [],
+  "pairs": [
+    {
+      "bed": "runoff",
+      "geom": "mammary",
+      "motion": 0,
+      "k": 0.002,
+      "forceChange": -45.19289064778555,
+      "hoopChange": 68.48183479636982,
+      "peakChange": 112.06610856730381
+    },
+    {
+      "bed": "runoff",
+      "geom": "mammary",
+      "motion": 0,
+      "k": 0.02,
+      "forceChange": -15.415860696089045,
+      "hoopChange": 18.96539682540197,
+      "peakChange": 31.791038808306894
+    },
+    {
+      "bed": "runoff",
+      "geom": "mammary",
+      "motion": 0.03,
+      "k": 0.002,
+      "forceChange": -49.78006445842366,
+      "hoopChange": -11.47982829207842,
+      "peakChange": 0.18423452896987325
+    },
+    {
+      "bed": "runoff",
+      "geom": "mammary",
+      "motion": 0.03,
+      "k": 0.02,
+      "forceChange": -30.193071994533483,
+      "hoopChange": -6.90822634783097,
+      "peakChange": 1.499230748235103
+    },
+    {
+      "bed": "runoff",
+      "geom": "coronary",
+      "motion": 0,
+      "k": 0.002,
+      "forceChange": -46.62419109054608,
+      "hoopChange": 58.72312518885696,
+      "peakChange": 97.02277699297224
+    },
+    {
+      "bed": "runoff",
+      "geom": "coronary",
+      "motion": 0,
+      "k": 0.02,
+      "forceChange": -16.253444050187483,
+      "hoopChange": 16.867686593250397,
+      "peakChange": 28.496158647880687
+    },
+    {
+      "bed": "runoff",
+      "geom": "coronary",
+      "motion": 0.03,
+      "k": 0.002,
+      "forceChange": -50.16797424250047,
+      "hoopChange": -13.869998261990757,
+      "peakChange": -0.32283702095758926
+    },
+    {
+      "bed": "runoff",
+      "geom": "coronary",
+      "motion": 0.03,
+      "k": 0.02,
+      "forceChange": -28.591936292716657,
+      "hoopChange": -7.532561081319733,
+      "peakChange": 1.4049648828993844
+    },
+    {
+      "bed": "compressed",
+      "geom": "mammary",
+      "motion": 0,
+      "k": 0.002,
+      "forceChange": -45.17219009630864,
+      "hoopChange": 69.44327512076427,
+      "peakChange": 113.21670682417779
+    },
+    {
+      "bed": "compressed",
+      "geom": "mammary",
+      "motion": 0,
+      "k": 0.02,
+      "forceChange": -15.3968972394675,
+      "hoopChange": 19.303025926816943,
+      "peakChange": 32.32004463431905
+    },
+    {
+      "bed": "compressed",
+      "geom": "mammary",
+      "motion": 0.03,
+      "k": 0.002,
+      "forceChange": -51.39260206728478,
+      "hoopChange": -7.0291475187795776,
+      "peakChange": 1.2807928672472046
+    },
+    {
+      "bed": "compressed",
+      "geom": "mammary",
+      "motion": 0.03,
+      "k": 0.02,
+      "forceChange": -34.93303021346509,
+      "hoopChange": -5.523019428102016,
+      "peakChange": 1.7057827287598748
+    },
+    {
+      "bed": "compressed",
+      "geom": "coronary",
+      "motion": 0,
+      "k": 0.002,
+      "forceChange": -46.607805430002294,
+      "hoopChange": 59.549542567222645,
+      "peakChange": 98.04228881569539
+    },
+    {
+      "bed": "compressed",
+      "geom": "coronary",
+      "motion": 0,
+      "k": 0.02,
+      "forceChange": -16.235981504070175,
+      "hoopChange": 17.163772300891054,
+      "peakChange": 28.963854369639574
+    },
+    {
+      "bed": "compressed",
+      "geom": "coronary",
+      "motion": 0.03,
+      "k": 0.002,
+      "forceChange": -51.00037558978693,
+      "hoopChange": -9.684562939472642,
+      "peakChange": 0.6253378208103122
+    },
+    {
+      "bed": "compressed",
+      "geom": "coronary",
+      "motion": 0.03,
+      "k": 0.02,
+      "forceChange": -31.503524435407414,
+      "hoopChange": -6.181324151396083,
+      "peakChange": 1.5768927520422027
+    }
+  ],
+  "sensitivity": [
+    {
+      "phase": -0.1,
+      "external": 0,
+      "forceChange": -20.167431131002388,
+      "hoopChange": -8.391102805860317,
+      "peakChange": 1.2143531981632316
+    },
+    {
+      "phase": -0.1,
+      "external": 10,
+      "forceChange": -20.73779826526845,
+      "hoopChange": -9.888200410926185,
+      "peakChange": 1.1103966748556848
+    },
+    {
+      "phase": 0,
+      "external": 0,
+      "forceChange": -31.503524435407414,
+      "hoopChange": -6.181324151396083,
+      "peakChange": 1.5768927520422027
+    },
+    {
+      "phase": 0,
+      "external": 10,
+      "forceChange": -29.269442675177835,
+      "hoopChange": -7.210513510721461,
+      "peakChange": 1.4398551711008123
+    },
+    {
+      "phase": 0.1,
+      "external": 0,
+      "forceChange": -20.776994915188663,
+      "hoopChange": -7.301963590091509,
+      "peakChange": 1.4646737539845134
+    },
+    {
+      "phase": 0.1,
+      "external": 10,
+      "forceChange": -21.289096873880673,
+      "hoopChange": -8.572335161410427,
+      "peakChange": 1.1443745762105495
+    }
+  ],
+  "mobility": [
+    {
+      "relief": 0,
+      "F": 0.061484802401931764,
+      "hoop": 1.8269330495074556
+    },
+    {
+      "relief": 0.5,
+      "F": 0.03074240120096588,
+      "hoop": 3.2029610443587666
+    },
+    {
+      "relief": 1,
+      "F": 7.37257477290143e-18,
+      "hoop": 4.424842975624405
+    }
+  ]
+}
