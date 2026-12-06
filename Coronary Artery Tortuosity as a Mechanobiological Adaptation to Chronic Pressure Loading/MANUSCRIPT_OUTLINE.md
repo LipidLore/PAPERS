@@ -1,6 +1,6 @@
 # Coronary Artery Tortuosity as a Mechanobiological Adaptation to Chronic Pressure Loading: A First-Principles Computational Investigation
 
-**Working outline v0.2 — 6 December 2026**
+**Working outline v0.3 — 6 December 2026**
 
 Article type: theoretical and computational biomechanics; classification as original computational research is conditional on completion and validation of the proposed analyses.
 
@@ -22,21 +22,19 @@ Coronary artery tortuosity is commonly characterized in terms of its anatomical 
 
 ## 1. Introduction
 
-### 1.1. A Tale of Two Engineers: The Thermal Expansion Loop
+### 1.1. A Tale of Two Engineers
 
-Imagine two engineers tasked with transporting oil across a desert. The first designs a straight pipeline: the shortest route, requiring less steel and minimizing unnecessary hydraulic losses. The second introduces a series of omega-shaped bends at regular intervals. Judged solely by material consumption, construction time, and hydraulic efficiency, the second design appears inferior.
+Two engineers are asked to design a pipeline across a desert. The first draws a straight line. The second introduces a series of Ω-shaped loops. By every conventional measure of hydraulic efficiency, the first design is superior: it requires less material, follows a shorter path, and offers less resistance to flow.
 
-Yet the desert imposes a constraint absent from this comparison. As daytime temperatures rise and nighttime temperatures fall, the steel undergoes repeated thermal expansion and contraction. If its axial displacement is restrained, these changes generate mechanical loads. The bends, known in piping engineering as **thermal expansion loops**, provide geometric flexibility: they accommodate part of the thermally induced displacement through bending rather than requiring the same degree of axial material deformation or restraint reaction.
+The second engineer, however, has designed not for a single temperature, but for the full range of temperatures the pipeline will experience. As the steel expands during the day and contracts at night, the loops accommodate changes in length through bending, reducing the forces transmitted to the pipeline's restraints. These deliberately introduced deviations from the shortest path are known as **thermal expansion loops**.
 
-An observer unaware of the temperature cycle might correctly identify the longer route and its hydraulic disadvantages while entirely missing the mechanical reason for its geometry.
+An observer unaware of the daily temperature cycle could characterize the geometry of the second pipeline with extraordinary precision, quantify its pressure losses, and still fail to understand why it was built that way. What appears inefficient when the pipeline is considered solely as a hydraulic system becomes intelligible when it is considered as a mechanical structure.
 
-Now consider the epicardial coronary arteries. These conduits are subjected to pulsatile transmural pressure, cyclic cardiac motion, anatomical constraints, and chronic changes in their material properties and reference configuration. Could their tortuosity represent a comparable geometric response to an otherwise incompatible change in preferred axial length?
+The coronary arteries present a similar geometric paradox. Their tortuous configuration increases the length of the path between two points, yet occurs in conduits whose walls are subjected to recurrent pressure loading and whose axial displacement is anatomically constrained. Unlike steel, arterial tissue is anisotropic, nonlinear, viscoelastic, and capable of altering its reference configuration through growth and remodeling.
 
-The analogy suggests a reversal of the conventional research question. Rather than asking only what adverse hemodynamic consequences coronary tortuosity produces, we ask: **what mechanical problem might coronary tortuosity solve?**
+Could coronary tortuosity represent a solution to a mechanical problem that cannot be identified from the study of flow alone?
 
-The hypothesis is not that arterial tissue behaves like steel, nor that geometrical resemblance establishes a common mechanism. It is that thermal expansion and pressure-dependent axial deformation may generate a mathematically analogous incompatibility between the preferred length of a conduit and its imposed spatial constraints. Whether coronary pressure–axial coupling is sufficiently large, and whether tortuosity actually reduces the resulting cyclic mechanical burden, are the questions this study is designed to test.
-
-> Drafting/source note (remove or adapt for submission): the illustrative story was inspired by the video [Why He Bent A Pipeline Into 1,000 Loops](https://www.youtube.com/watch?v=njqfdJh7R5A), supplied by the author. It is presented as a thought experiment, not as a verified historical event. The final manuscript should cite a technical piping-engineering reference for expansion-loop mechanics rather than rely on the video as scientific evidence.
+We investigate whether pressure-dependent axial deformation, combined with anatomical constraints and chronic remodeling, can generate the same class of mechanical incompatibility that expansion loops are designed to accommodate, and whether coronary curvature can provide a measurable compensatory benefit.
 
 ### 1.2. The geometric paradox
 
