@@ -1,0 +1,82 @@
+{
+  "p": {
+    "EA": 5.734276789092219,
+    "F0": 0.26610580988152727,
+    "beta": -0.00041807224978820717,
+    "B": 10.494591279186505
+  },
+  "checks": [
+    {
+      "P": 80,
+      "g": 0.05,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 80,
+      "g": 0.1,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 80,
+      "g": 0.15,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 120,
+      "g": 0.05,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 120,
+      "g": 0.1,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 120,
+      "g": 0.15,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 160,
+      "g": 0.05,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 160,
+      "g": 0.1,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    },
+    {
+      "P": 160,
+      "g": 0.15,
+      "coarse": 1,
+      "fine": 1,
+      "difference": 0,
+      "modeAgreement": true
+    }
+  ]
+}
