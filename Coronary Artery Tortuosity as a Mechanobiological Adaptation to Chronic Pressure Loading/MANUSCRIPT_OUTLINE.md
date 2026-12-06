@@ -1,6 +1,6 @@
 # Coronary Artery Tortuosity as a Mechanobiological Adaptation to Chronic Pressure Loading: A First-Principles Computational Investigation
 
-**Working outline v0.1 — 6 December 2026**
+**Working outline v0.2 — 6 December 2026**
 
 Article type: theoretical and computational biomechanics; classification as original computational research is conditional on completion and validation of the proposed analyses.
 
@@ -22,21 +22,37 @@ Coronary artery tortuosity is commonly characterized in terms of its anatomical 
 
 ## 1. Introduction
 
-### 1.1. The geometric paradox
+### 1.1. A Tale of Two Engineers: The Thermal Expansion Loop
+
+Imagine two engineers tasked with transporting oil across a desert. The first designs a straight pipeline: the shortest route, requiring less steel and minimizing unnecessary hydraulic losses. The second introduces a series of omega-shaped bends at regular intervals. Judged solely by material consumption, construction time, and hydraulic efficiency, the second design appears inferior.
+
+Yet the desert imposes a constraint absent from this comparison. As daytime temperatures rise and nighttime temperatures fall, the steel undergoes repeated thermal expansion and contraction. If its axial displacement is restrained, these changes generate mechanical loads. The bends, known in piping engineering as **thermal expansion loops**, provide geometric flexibility: they accommodate part of the thermally induced displacement through bending rather than requiring the same degree of axial material deformation or restraint reaction.
+
+An observer unaware of the temperature cycle might correctly identify the longer route and its hydraulic disadvantages while entirely missing the mechanical reason for its geometry.
+
+Now consider the epicardial coronary arteries. These conduits are subjected to pulsatile transmural pressure, cyclic cardiac motion, anatomical constraints, and chronic changes in their material properties and reference configuration. Could their tortuosity represent a comparable geometric response to an otherwise incompatible change in preferred axial length?
+
+The analogy suggests a reversal of the conventional research question. Rather than asking only what adverse hemodynamic consequences coronary tortuosity produces, we ask: **what mechanical problem might coronary tortuosity solve?**
+
+The hypothesis is not that arterial tissue behaves like steel, nor that geometrical resemblance establishes a common mechanism. It is that thermal expansion and pressure-dependent axial deformation may generate a mathematically analogous incompatibility between the preferred length of a conduit and its imposed spatial constraints. Whether coronary pressure–axial coupling is sufficiently large, and whether tortuosity actually reduces the resulting cyclic mechanical burden, are the questions this study is designed to test.
+
+> Drafting/source note (remove or adapt for submission): the illustrative story was inspired by the video [Why He Bent A Pipeline Into 1,000 Loops](https://www.youtube.com/watch?v=njqfdJh7R5A), supplied by the author. It is presented as a thought experiment, not as a verified historical event. The final manuscript should cite a technical piping-engineering reference for expansion-loop mechanics rather than rely on the video as scientific evidence.
+
+### 1.2. The geometric paradox
 
 - Why would a conduit transporting fluid adopt a longer, curved route rather than the shortest hydraulically efficient path?
 - Distinguish geometric formation, mechanical utility, and clinical consequences. They are separate questions.
 - Introduce the pipeline expansion-loop analogy: a constrained conduit may trade hydraulic efficiency for geometric accommodation of a changing preferred length.
 - Clarify that morphological similarity generates a hypothesis, not proof of a shared mechanism.
 
-### 1.2. The coronary artery as an engineering system
+### 1.3. The coronary artery as an engineering system
 
 - A branching, pulsatile, pressurized network with spatially variable external pressure.
 - A nonlinear, anisotropic, viscoelastic, actively contracting wall.
 - Axial prestretch, residual stress, finite bending stiffness, and distributed myocardial support.
 - Moving attachment points and a reference configuration that evolves through biological remodeling.
 
-### 1.3. Empirical constraints on a unified explanation
+### 1.4. Empirical constraints on a unified explanation
 
 Introduce six observations to be audited against the primary literature:
 
@@ -47,7 +63,7 @@ Introduce six observations to be audited against the primary literature:
 5. Experimentally induced tortuosity following axial unloading.
 6. Inverse association with local coronary atherosclerosis in some studies, acknowledging discordant findings.
 
-### 1.4. Research gap and objectives
+### 1.5. Research gap and objectives
 
 Distinguish the existing arterial-buckling and growth-remodeling literature from the proposed contribution: testing whether acquired curvature provides a measurable advantage under realistic coronary loading, specifically pressure-dependent axial incompatibility.
 
